@@ -25,7 +25,7 @@
   "dependencies": {
     "tree-sitter-wasms": "^0.1.11",
     "web-tree-sitter": "^0.22.2",
-    "pdfjs-dist": "4.0.379"
+    "pdfjs-dist": "5.5.207"
   },
   "optionalDependencies": {
     "llamaindex": "0.1.21"
@@ -43,14 +43,14 @@
     "@types/ws": "^8.5.10",
     "commander": "^12.0.0",
     "dotenv": "^16.4.5",
-    "esbuild": "^0.20.2",
+    "esbuild": "^0.25.0",
     "execa": "^8.0.1",
-    "file-type": "^19.0.0",
+    "file-type": "^21.3.2",
     "fs-extra": "^11.2.0",
     "genaiscript-core": "*",
     "get-stdin": "^9.0.0",
-    "glob": "^10.3.10",
-    "mammoth": "^1.7.0",
+    "glob": "^12.0.0",
+    "mammoth": "^1.11.0",
     "node-sarif-builder": "^3.0.0",
     "openai": "^4.28.4",
     "ora": "^8.0.1",
@@ -59,7 +59,7 @@
     "semver": "^7.6.0",
     "tsx": "^4.7.1",
     "typescript": "^5.3.3",
-    "zx": "^7.2.3"
+    "zx": "^8.8.5"
   },
   "scripts": {
     "compile": "esbuild src/main.ts --bundle --platform=node --target=node20 --outfile=built/genaiscript.cjs --external:pdfjs-dist --external:llamaindex --external:web-tree-sitter --external:tree-sitter-wasms && echo '#!/usr/bin/env node' | cat - built/genaiscript.cjs > temp && mv temp built/genaiscript.cjs",
