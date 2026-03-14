@@ -355,11 +355,11 @@
         "vscode-uri": "^3.0.8",
         "webfont": "^11.2.26",
         "websocket-polyfill": "0.0.3",
-        "zx": "^7.2.3"
+        "zx": "^8.8.5"
     },
     "dependencies": {
-        "mammoth": "^1.7.0",
-        "pdfjs-dist": "4.0.379",
+        "mammoth": "^1.11.0",
+        "pdfjs-dist": "5.5.207",
         "tree-sitter-wasms": "^0.1.11",
         "web-tree-sitter": "^0.22.2"
     },
